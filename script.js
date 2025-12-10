@@ -1,10 +1,7 @@
-// ===== Local variables to make the page dynamic =====
 
-// You can change this name to whatever you like
-const applicantName = "Rohan"; // local variable
+const applicantName = "Rohan"; 
 const positionName = "Frontend Intern";
 
-// DeepThought tech stack – rendered as chips
 const techStack = [
   "MongoDB",
   "Node.js",
@@ -17,7 +14,6 @@ const techStack = [
   "Vanilla JavaScript"
 ];
 
-// Tasks list – built dynamically on the page
 const tasks = [
   {
     id: "Task 1",
@@ -37,23 +33,19 @@ const tasks = [
   }
 ];
 
-// ===== Apply dynamic content to the DOM =====
 document.addEventListener("DOMContentLoaded", () => {
-  // Hero text using applicantName + positionName
   const heroTitle = document.getElementById("hero-title");
   const heroSubtitle = document.getElementById("hero-subtitle");
 
   heroTitle.textContent = `${positionName} Assignment`;
   heroSubtitle.textContent = `Hi ${applicantName}, your challenge is to convert the Figma design into a responsive webpage and add a small dynamic feature using JavaScript.`;
 
-  // CTA button scrolls to tasks section
   const ctaBtn = document.getElementById("cta-btn");
   ctaBtn.addEventListener("click", () => {
     const tasksSection = document.getElementById("tasks");
     tasksSection.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 
-  // Render Tech Stack chips from local array
   const techStackList = document.getElementById("tech-stack-list");
   techStack.forEach((item) => {
     const li = document.createElement("li");
@@ -62,7 +54,6 @@ document.addEventListener("DOMContentLoaded", () => {
     techStackList.appendChild(li);
   });
 
-  // Render Assignment Tasks from local array of objects
   const tasksContainer = document.getElementById("tasks-container");
 
   tasks.forEach((task) => {
@@ -79,7 +70,6 @@ document.addEventListener("DOMContentLoaded", () => {
     tasksContainer.appendChild(card);
   });
 
-  // Dynamic year in footer
   const yearSpan = document.getElementById("current-year");
   yearSpan.textContent = new Date().getFullYear();
 });
