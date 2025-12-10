@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>DeepThought – Frontend Intern Assignment</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <!-- Top bar / logo -->
+      <header class="header">
+        <div class="logo">
+          <span class="logo-mark">DT</span>
+          <span class="logo-text">DeepThought</span>
+        </div>
+
+        <nav class="nav">
+          <a href="#role">Role</a>
+          <a href="#tasks">Tasks</a>
+          <a href="#submission">Submission</a>
+        </nav>
+      </header>
+
+      <!-- Hero section -->
+      <section class="hero" id="role">
+        <div class="hero-text">
+          <p class="badge">Option 5 · Frontend Development</p>
+          <h1 id="hero-title">Frontend Intern Assignment</h1>
+          <p id="hero-subtitle" class="hero-subtitle">
+            Build the UI from the given Figma file and bring it to life with
+            JavaScript.
+          </p>
+          <button class="btn-primary" id="cta-btn">
+            Start the Assignment
+          </button>
+        </div>
+
+        <div class="hero-card">
+          <h2>Position Details</h2>
+          <dl>
+            <div class="detail-row">
+              <dt>Position</dt>
+              <dd>Frontend Intern</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Required Skillset</dt>
+              <dd>HTML, CSS, JavaScript</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- Main grid -->
+      <main class="grid">
+        <!-- LEFT COLUMN -->
+        <section class="column">
+          <!-- DT Tech Stack -->
+          <article class="card">
+            <h2>DT Tech Stack</h2>
+            <p class="muted">
+              As a DT Intern, you get exposure to multiple technologies across
+              the stack.
+            </p>
+            <ul class="chip-list" id="tech-stack-list">
+              <!-- Filled dynamically from JS -->
+            </ul>
+          </article>
+
+          <!-- About DeepTech -->
+          <article class="card">
+            <h2>About DeepTech</h2>
+            <p>
+              A technology is considered to be <strong>DeepTech</strong> if a
+              considerable amount of research has gone into its development.
+            </p>
+            <p>
+              DeepThought has researched <strong>psychology</strong> to develop
+              a new way of building EdTech applications.
+            </p>
+          </article>
+
+          <!-- DeepTech Mindset -->
+          <article class="card">
+            <h2>DeepTech Mindset</h2>
+            <ul class="bullet-list">
+              <li>Comprehend new ideas deeply</li>
+              <li>Think abstract and brainstorm more</li>
+              <li>Ask questions fearlessly</li>
+              <li>Get excited about new possibilities through technology</li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- RIGHT COLUMN -->
+        <section class="column">
+          <!-- Tasks -->
+          <article class="card" id="tasks">
+            <h2>Assignment Tasks</h2>
+            <div id="tasks-container" class="task-list">
+              <!-- Filled dynamically from JS -->
+            </div>
+          </article>
+
+          <!-- Why these tasks -->
+          <article class="card">
+            <h2>Why these tasks?</h2>
+            <p>
+              To succeed as a Frontend developer at DeepThought, three qualities
+              are essential:
+            </p>
+            <ol class="bullet-list numbered">
+              <li>Comprehension of documentation</li>
+              <li>Aesthetic sense</li>
+              <li>Execution of logic</li>
+            </ol>
+            <p>
+              These tasks assess your ability to understand functionality and
+              execute with a balance of <strong>design</strong> and
+              <strong>logic</strong>.
+            </p>
+          </article>
+
+          <!-- Submission -->
+          <article class="card" id="submission">
+            <h2>Submission</h2>
+            <p>
+              Upload your project code to <strong>GitHub</strong> and share the
+              repository link using the Google Form.
+            </p>
+            <p class="muted small">
+              Once you submit your assignment, you will receive the link to the
+              next round WhatsApp group.
+            </p>
+
+            <div class="submission-link">
+              <span class="label">Submission Form</span>
+              <a
+                href="https://forms.gle/GCCJjDtZrnxmakLd6"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open Google Form
+              </a>
+            </div>
+          </article>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>© <span id="current-year"></span> DeepThought · Frontend Intern</span>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
